@@ -53,3 +53,5 @@ this is to get users into the habit of doing daily commits to git and practice
 26 Nov 2026 - update to extend streak
 27 Nov 2026 - update to extend streak
 29 Nov 2026 - have to extend streak. not sure what i am looking at for the functional programming module today
+
+01 Dec 2026 - no time to do boot.dev today. tomorrow is subscription renewal
