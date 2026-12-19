@@ -57,4 +57,5 @@ this is to get users into the habit of doing daily commits to git and practice
 01 Dec 2026 - no time to do boot.dev today. tomorrow is subscription renewal
 02 Dec 2026 - entry in the morning to extend streak. 
 06 Dec 2026 - weekend entry. just in case i cant do one lesson in time today
+19 Dec 2026 - might be longest break between entries. extending streak here. I am on memoization now.
 
