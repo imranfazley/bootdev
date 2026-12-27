@@ -59,4 +59,4 @@ this is to get users into the habit of doing daily commits to git and practice
 06 Dec 2026 - weekend entry. just in case i cant do one lesson in time today
 19 Dec 2026 - might be longest break between entries. extending streak here. I am on memoization now.
 20 Dec 2026 - xtend streak
-
+27 Dec 2026 - almost year end. extending streak. its 1130pm at time of writing
